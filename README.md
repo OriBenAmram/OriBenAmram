@@ -1,4 +1,5 @@
-**Hi, I'm Ori **
+**Hi, I'm Ori**
+
 I'm a Computer Science and Physics student at the Hebrew University of Jerusalem, with two years of experience as a full-stack developer. I have only a few courses left, and my eyes are set on the next challenge.  
 
 I created [RoomyGo](https://www.roomygo.com/listings), a production web and mobile platform (Next.js) for apartment and roommate matching. In short, it started with a problem I noticed among friends. I surveyed dozens of people, and the top pain point for anyone offering a room was the flood of irrelevant WhatsApp messages from applicants with no real profile. So every applicant lands on the publisher's page with a rich profile, the publisher approves only the ones they want, and the phone number is revealed only after approval.
